@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "esp32",
+    "title": "ESP32 IoT Sensor Board",
+    "category": "PCB \u00b7 Embedded \u00b7 IoT",
+    "status": "confirmed title",
+    "summary": "ESP32-based sensor board; project title confirmed. Specific interfaces, firmware functions and design outcomes are not documented here.",
+    "scope": "Define sensing requirements; review power, interfaces and board layout; integrate firmware and verify operation.",
+    "reference_image": "engineering-1.webp"
+  },
+  {
+    "slug": "stm32",
+    "title": "STM32 Controller Board",
+    "category": "Embedded systems",
+    "status": "proposed design study",
+    "summary": "Proposed controller design study for a microcontroller-based product.",
+    "scope": "Define peripheral requirements, clocking, power rails and debug access; plan firmware and board bring-up.",
+    "reference_image": "engineering-2.webp"
+  },
+  {
+    "slug": "rp2040",
+    "title": "RP2040 Interface Board",
+    "category": "PCB design",
+    "status": "proposed design study",
+    "summary": "Proposed compact interface board using the RP2040 platform.",
+    "scope": "Plan GPIO allocation, USB interface, power distribution and firmware verification.",
+    "reference_image": "engineering-3.webp"
+  },
+  {
+    "slug": "can",
+    "title": "CAN Bus Node",
+    "category": "Industrial connectivity",
+    "status": "proposed design study",
+    "summary": "Proposed wired communications node for distributed electronics.",
+    "scope": "Evaluate transceiver selection, termination, protection and firmware message handling.",
+    "reference_image": "reference-2.webp"
+  },
+  {
+    "slug": "rs485",
+    "title": "RS485 Sensor Interface",
+    "category": "Industrial connectivity",
+    "status": "proposed design study",
+    "summary": "Proposed differential serial interface for remote sensor connections.",
+    "scope": "Plan bus topology, termination, biasing, isolation needs and serial protocol testing.",
+    "reference_image": "reference-3.webp"
+  },
+  {
+    "slug": "mqtt",
+    "title": "MQTT IoT Gateway",
+    "category": "IoT systems",
+    "status": "proposed design study",
+    "summary": "Proposed gateway connecting sensor data to an MQTT service.",
+    "scope": "Define data acquisition, network reconnection, message formats and integration tests.",
+    "reference_image": "reference-5.webp"
+  },
+  {
+    "slug": "power",
+    "title": "Power Supply PCB",
+    "category": "Hardware design",
+    "status": "proposed design study",
+    "summary": "Proposed regulated power board for embedded electronics.",
+    "scope": "Define voltage and current requirements, component selection, layout and thermal review.",
+    "reference_image": "engineering-1.webp"
+  },
+  {
+    "slug": "usb",
+    "title": "USB Peripheral Interface",
+    "category": "Embedded systems",
+    "status": "proposed design study",
+    "summary": "Proposed USB-connected peripheral design.",
+    "scope": "Review connector protection, signal routing, firmware interface and host compatibility.",
+    "reference_image": "engineering-2.webp"
+  },
+  {
+    "slug": "rtos",
+    "title": "RTOS Sensor Controller",
+    "category": "Firmware development",
+    "status": "proposed design study",
+    "summary": "Proposed multitasking firmware architecture for a sensor controller.",
+    "scope": "Plan task scheduling, queues, timing constraints, fault handling and debugging.",
+    "reference_image": "engineering-3.webp"
+  },
+  {
+    "slug": "arduino",
+    "title": "Arduino Sensor Prototype",
+    "category": "Hardware integration",
+    "status": "proposed design study",
+    "summary": "Proposed proof-of-concept for sensor acquisition and peripheral integration.",
+    "scope": "Define sensor interfaces, firmware modules, calibration requirements and bench tests.",
+    "reference_image": "reference-2.webp"
+  }
+]
