@@ -12,3 +12,6 @@
 @media(max-width:1000px){.special-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.process-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.special-grid,.servicegrid-pro,.deliverable-grid{grid-template-columns:1fr}.process-steps{grid-template-columns:1fr 1fr}.portfoliohead{display:block}.filters{margin-top:18px}.service-visual{height:190px}}
 @media(max-width:460px){.process-steps{grid-template-columns:1fr}.tools-row span{padding:10px 13px;font-size:13px}}
+
+/* Additional project examples and expanded portfolio layouts */
+.service-visual{height:220px;object-fit:cover}.portfolio-note{font-size:13px;margin-top:20px;border-left:2px solid var(--accent);padding-left:14px}.project-grid .projectcard{min-width:0}.project-grid .projectbody{min-height:260px}@media(max-width:760px){.special-grid{grid-template-columns:1fr}.process-steps{grid-template-columns:1fr 1fr}.deliverable-grid{grid-template-columns:1fr}}
